@@ -11,3 +11,5 @@ GP11
 GP12
 GP25 (no access)
 
+![RP2040 Pinout](https://www.waveshare.com/w/upload/thumb/8/8e/RP2040-LCD-0.96-details-7.jpg/800px-RP2040-LCD-0.96-details-7.jpg)
+
