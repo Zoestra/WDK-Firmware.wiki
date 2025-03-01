@@ -6,4 +6,4 @@ Welcome to the WDK-Firmware wiki!
 
 ### Documentation
 
-(Waveshare 2040 with LCD)[Waveshare RP2040 LCD.md]
+[Waveshare 2040 with LCD](Waveshare_RP2040_LCD.md)
