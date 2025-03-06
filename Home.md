@@ -13,3 +13,4 @@ Welcome to the WDK-Firmware wiki!
 ### Schematics
 
 ![RotoMaxetron-Schematic](https://github.com/user-attachments/assets/d0979668-dc3c-47ec-907a-ea837dcc594d)
+![Rotomaxetron-Wiring-Diagram excalidraw](https://github.com/user-attachments/assets/37a7da4b-f96d-4525-9dd8-b055f6b24242)
